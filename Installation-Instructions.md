@@ -16,7 +16,7 @@
 * Obtain Cuneiform example
 <br> `wget https://github.com/joergen7/cuneiform/raw/master/variant-call07a.cf`
 * Run the example from command line
-<br> `yarn jar software/hadoop-2.2.0/share/hadoop/yarn/lib/hiway.jar -jar software/hadoop-2.2.0/share/hadoop/yarn/lib/hiway.jar de.huberlin.hiway.app.Client -workflow variant-call07a.cf`
+<br> `yarn jar $HADOOP_HOME/share/hadoop/yarn/lib/hiway.jar -jar $HADOOP_HOME/share/hadoop/yarn/lib/hiway.jar de.huberlin.hiway.app.Client -workflow variant-call07a.cf`
 
 ### Notes
 * Note that Hadoop as well as Hi-WAY can be installed without any root privileges whatsoever
