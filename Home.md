@@ -18,5 +18,5 @@ that it is able to restart failed tasks.
 </p>
 
 <p>
-The installation instructions can be found <a href="Installation Instructions">here</a>.
+The installation instructions can be found <a href="https://github.com/marcbux/Hi-WAY/wiki/Installation-Instructions">here</a>.
 </p>
