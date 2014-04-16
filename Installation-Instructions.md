@@ -6,7 +6,7 @@
 * Install Hi-WAY library
 <br> `wget https://github.com/marcbux/Hi-WAY/raw/master/bin/hiway.jar -P $HADOOP_HOME/share/hadoop/yarn/lib`
 * Install Cuneiform library
-<br> `wget https://github.com/joergen7/cuneiform/raw/master/cuneiform-0.14.03.6.jar -P $HADOOP_HOME/share/hadoop/yarn/lib`
+<br> `wget https://github.com/joergen7/cuneiform/raw/master/cuneiform-0.14.04.3.jar -P $HADOOP_HOME/share/hadoop/yarn/lib`
 * Install Pegasus libraries (if DAX workflows are to be executed):
 <br> `wget http://download.pegasus.isi.edu/wms/download/4.2/pegasus-binary-4.2.2-x86_64_deb_6.tar.gz`
 <br> `tar xzvf pegasus-binary-4.2.2-x86_64_deb_6.tar.gz`
